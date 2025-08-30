@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "title": "Vegetable Stir Fry",
+    "description": "A quick and healthy vegetable stir fry with tofu and soy sauce.",
+    "category": "Vegetarian",
+    "totalTime": "25 minutes",
+    "servings": 4,
+    "ingredients": [
+      "2 tbsp vegetable oil",
+      "1 block firm tofu, cubed",
+      "2 bell peppers, sliced",
+      "1 onion, sliced",
+      "2 carrots, julienned",
+      "3 cloves garlic, minced",
+      "1 tbsp ginger, minced",
+      "3 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "1 tsp cornstarch",
+      "2 green onions, chopped"
+    ],
+    "steps": [
+      "Press tofu to remove excess water and cut into cubes.",
+      "Heat oil in a large wok or skillet over high heat.",
+      "Add tofu and cook until golden, about 5 minutes.",
+      "Add vegetables and stir fry for 5-7 minutes until crisp-tender.",
+      "Add garlic and ginger, cook for 1 minute.",
+      "Mix soy sauce, sesame oil, and cornstarch in a small bowl.",
+      "Pour sauce over vegetables and toss to coat.",
+      "Garnish with green onions and serve hot."
+    ],
+    "thumbnail": "/images/vegetarian-thumbnail.jpg",
+    "hero": "/images/vegetarian-hero.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Classic Beef Burger",
+    "description": "Juicy beef burgers with fresh toppings and homemade sauce.",
+    "category": "Meat",
+    "totalTime": "30 minutes",
+    "servings": 4,
+    "ingredients": [
+      "1 lb ground beef",
+      "1 tsp salt",
+      "1/2 tsp black pepper",
+      "1/2 tsp garlic powder",
+      "4 burger buns",
+      "4 slices cheese",
+      "1 tomato, sliced",
+      "1 onion, sliced",
+      "4 lettuce leaves",
+      "2 tbsp mayonnaise",
+      "1 tbsp ketchup",
+      "1 tsp pickle relish"
+    ],
+    "steps": [
+      "Mix ground beef with salt, pepper, and garlic powder.",
+      "Form into 4 patties, slightly larger than buns.",
+      "Heat a skillet over medium-high heat.",
+      "Cook patties for 4-5 minutes per side for medium doneness.",
+      "Add cheese in last minute of cooking.",
+      "Mix mayonnaise, ketchup, and relish for sauce.",
+      "Toast buns lightly in the skillet.",
+      "Assemble burgers: bottom bun, sauce, lettuce, patty, tomato, onion, sauce, top bun."
+    ],
+    "thumbnail": "/images/meat-thumbnail.jpg",
+    "hero": "/images/meat-hero.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Berry Smoothie Bowl",
+    "description": "A refreshing smoothie bowl topped with fresh fruits and granola.",
+    "category": "Breakfast",
+    "totalTime": "10 minutes",
+    "servings": 2,
+    "ingredients": [
+      "2 frozen bananas",
+      "1 cup mixed berries",
+      "1/2 cup Greek yogurt",
+      "1/4 cup milk",
+      "1 tbsp honey",
+      "1/4 cup granola",
+      "1/4 cup fresh berries",
+      "1 tbsp chia seeds",
+      "1 tbsp shredded coconut"
+    ],
+    "steps": [
+      "Blend frozen bananas, mixed berries, yogurt, milk, and honey until smooth.",
+      "Pour into bowls.",
+      "Top with granola, fresh berries, chia seeds, and shredded coconut.",
+      "Serve immediately with a spoon."
+    ],
+    "thumbnail": "/images/breakfast-thumbnail.jpg",
+    "hero": "/images/breakfast-hero.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Mediterranean Salad",
+    "description": "Fresh Mediterranean salad with feta cheese and olives.",
+    "category": "Vegetarian",
+    "totalTime": "15 minutes",
+    "servings": 4,
+    "ingredients": [
+      "4 cups mixed greens",
+      "1 cucumber, diced",
+      "1 cup cherry tomatoes, halved",
+      "1/2 red onion, sliced",
+      "1/2 cup kalamata olives",
+      "1/2 cup feta cheese, crumbled",
+      "1/4 cup olive oil",
+      "2 tbsp red wine vinegar",
+      "1 tsp dried oregano",
+      "Salt and pepper to taste"
+    ],
+    "steps": [
+      "In a large bowl, combine mixed greens, cucumber, cherry tomatoes, red onion, and olives.",
+      "In a small bowl, whisk together olive oil, vinegar, oregano, salt, and pepper.",
+      "Pour dressing over salad and toss to combine.",
+      "Top with crumbled feta cheese.",
+      "Serve immediately."
+    ],
+    "thumbnail": "/images/vegetarian2-thumbnail.jpg",
+    "hero": "/images/vegetarian2-hero.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Chocolate Chip Cookies",
+    "description": "Classic homemade chocolate chip cookies that are soft and chewy.",
+    "category": "Dessert",
+    "totalTime": "25 minutes",
+    "servings": 24,
+    "ingredients": [
+      "2 1/4 cups all-purpose flour",
+      "1 tsp baking soda",
+      "1 tsp salt",
+      "1 cup butter, softened",
+      "3/4 cup granulated sugar",
+      "3/4 cup brown sugar",
+      "2 large eggs",
+      "2 tsp vanilla extract",
+      "2 cups chocolate chips"
+    ],
+    "steps": [
+      "Preheat oven to 375°F (190°C).",
+      "Mix flour, baking soda, and salt in a bowl.",
+      "In a separate large bowl, beat butter, granulated sugar, and brown sugar until creamy.",
+      "Add eggs one at a time, then add vanilla.",
+      "Gradually blend in flour mixture.",
+      "Stir in chocolate chips.",
+      "Drop rounded tablespoons of dough onto ungreased baking sheets.",
+      "Bake for 9-11 minutes until golden brown.",
+      "Cool on baking sheets for 2 minutes, then transfer to wire racks."
+    ],
+    "thumbnail": "/images/dessert-thumbnail.jpg",
+    "hero": "/images/dessert-hero.jpg"
+  }
+]
